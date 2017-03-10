@@ -8,7 +8,13 @@ Extreme storm events may evolve coast rapidly depending on existing morphologica
 
 swash regime --> collision regime --> overwash regime --> inundation regime (mild --> severe)
 
-![](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_Overwash.jpg)
+![swash regime](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_swash.jpg)
+
+![collision regime](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_Collision.jpg)
+
+![overwash regime](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_Overwash.jpg)
+
+![inundation regime](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_InundateBeach.jpg)
 
 Hypothesis: a Bayesian approach can be expolited to make quanttiative, probabilistic predictions of barrier-island dune evolution.
 
