@@ -1,4 +1,5 @@
 ## Probabilistic prediction of barrier-island response to hurricanes ; Plant & Stockdon 2012 ##
+_footer
 
 Temporal evolution of coastal morphologic features (shorelines, beaches, and dunes) is driven by hydrodynamic and sediment transport processes that vary temporally with wind, water levels, waves and currents.  The morphologic and hydronomic variables interact to produce morphological patterns including **sandbars**, **dune and berm ridges**, **breaches**, **inlets**, and **overwash fans**.  Processes responsible include: **sediment transport due to waves**, **alongshore currents**, **slumping**, **wave runup**, **overwash**, and **inundation**.  
 
