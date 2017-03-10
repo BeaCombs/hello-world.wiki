@@ -8,7 +8,11 @@ Extreme storm events may evolve coast rapidly depending on existing morphologica
 
 swash regime --> collision regime --> overwash regime --> inundation regime (mild --> severe)
 
+![](https://coastal.er.usgs.gov/hurricanes/impact-scale/images/scalingModel_2dunesInundation_Overwash.jpg)
+
 Hypothesis: a Bayesian approach can be expolited to make quanttiative, probabilistic predictions of barrier-island dune evolution.
 
 Prediction of changes in dune-crest elevation, **Zc** -- required by the S2000 conceptual model to identify the storm-response regime.  In principle, if we can predict changes in Zc, can predict future storm-response regimes.  
+
+
 
