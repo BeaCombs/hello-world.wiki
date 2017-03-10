@@ -4,7 +4,7 @@ Temporal evolution of coastal morphologic features (shorelines, beaches, and dun
 
 Extreme storm events may evolve coast rapidly depending on existing morphological features and hydrodynamic processes.  Interdependence has been described in terms of **storm regimes** [_Sallenger,_ 2000] wherein the type of morphological response is characterized according to the type of **fydrodynamic-morphology** interaction. (see link)
 
-`https://coastal.er.usgs.gov/hurricanes/impact-scale/`
+[storm regimes](https://coastal.er.usgs.gov/hurricanes/impact-scale/)
 
 swash regime --> collision regime --> overwash regime --> inundation regime (mild --> severe)
 
