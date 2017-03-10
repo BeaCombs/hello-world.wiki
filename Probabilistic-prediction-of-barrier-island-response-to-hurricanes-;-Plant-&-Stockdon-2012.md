@@ -5,3 +5,10 @@ Temporal evolution of coastal morphologic features (shorelines, beaches, and dun
 Extreme storm events may evolve coast rapidly depending on existing morphological features and hydrodynamic processes.  Interdependence has been described in terms of **storm regimes** [_Sallenger,_ 2000] wherein the type of morphological response is characterized according to the type of **fydrodynamic-morphology** interaction. (see link)
 
 `https://coastal.er.usgs.gov/hurricanes/impact-scale/`
+
+swash regime --> collision regime --> overwash regime --> inundation regime (mild --> severe)
+
+Hypothesis: a Bayesian approach can be expolited to make quanttiative, probabilistic predictions of barrier-island dune evolution.
+
+Prediction of changes in dune-crest elevation, **Zc** -- required by the S2000 conceptual model to identify the storm-response regime.  In principle, if we can predict changes in Zc, can predict future storm-response regimes.  
+
